@@ -2,7 +2,7 @@
   "name": "angular-20-host-app",
   "version": "0.0.0",
   "scripts": {
-    "start": "./entrypoint.sh",
+    "start": "node init && ./entrypoint.sh",
     "preview": "ng serve --configuration production --watch false",
     "watch": "ng serve --configuration development --watch true"
   },
