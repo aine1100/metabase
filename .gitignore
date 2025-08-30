@@ -15,13 +15,11 @@
 .idea/
 .nrepl-port
 .portal
-.vscode
 /*.h2.db
 /*.lock.db
 /*.mv.db
 /*.trace.db
 /.babel_cache
-/.env
 /.envrc
 /.lein-env
 /.lein-failures
@@ -156,3 +154,4 @@ CLAUDE.local.md
 
 /logs
 /.clojure-mcp
+config.bat
